@@ -1,0 +1,8 @@
+{
+    "selected_model": "Improved Model",
+    "test_mse": 0.5476531386375427,
+    "test_rmse": 0.7400359036138333,
+    "test_mae": 0.531471848487854,
+    "approximate_rmse_dollars": 74003.59036138334,
+    "approximate_mae_dollars": 53147.1848487854
+}
