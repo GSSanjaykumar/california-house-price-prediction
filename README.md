@@ -181,3 +181,14 @@ The project automatically generates:
 ## Disclaimer
 
 This is an educational machine learning project. Predictions are estimates based on historical dataset patterns and should not be treated as professional property valuations.
+
+
+## Visualizations
+
+### Training Loss Comparison
+
+![Training Loss](reports/training_loss_comparison.png)
+
+### Actual vs Predicted House Prices
+
+![Actual vs Predicted](reports/actual_vs_predicted.png)
